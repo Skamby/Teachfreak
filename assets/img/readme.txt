@@ -1,0 +1,1 @@
+Place your images here (product photos, blog covers, etc.).

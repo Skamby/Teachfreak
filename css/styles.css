@@ -1,0 +1,26 @@
+/* ======================================================
+   Laptop Store – Advanced HTML/CSS (Pastel Orange + Black)
+   Author: KG & KG (Kurt Gaso & Keneth Gamora)
+   ====================================================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+}
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+figure,
+blockquote,
+dl,
+dd {
+  margin: 0;
+}
