@@ -4,15 +4,27 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Home • Techfreak</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap"
-      rel="stylesheet"
-    />
     <link rel="stylesheet" href="css/styles.css" />
+    <script>
+      async function includeHTML(id, file) {
+        const resp = await fetch(file);
+        const text = await resp.text();
+        document.getElementById(id).innerHTML = text;
+      }
+      window.onload = () => {
+        includeHTML("header", "header.html");
+        includeHTML("footer", "footer.html");
+      };
+    </script>
   </head>
   <body>
-    <footer class="footer"></footer>
+    <div id="header"></div>
+
+    <main>
+      <h2>Welcome to Techfreak!</h2>
+      <p>This is the homepage.</p>
+    </main>
+
+    <div id="footer"></div>
   </body>
 </html>
